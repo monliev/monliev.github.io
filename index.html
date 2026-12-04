@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monliev Apps — Aplikasi Android Ringan &amp; Ramah Privasi</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --text: #1B2420;
+      --muted: #5C6B63;
+      --primary: #0E5A3E;
+      --accent: #B8860B;
+      --border: #E6E3DC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+    header { margin-bottom: 40px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: rgba(14, 90, 62, 0.08);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 600px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      letter-spacing: -0.015em;
+    }
+    .card p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 13px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--bg);
+    }
+    a.btn.primary {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+    .support {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .support p { margin: 0; color: var(--muted); font-size: 14px; }
+    .support a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">Android Developer · Offline-First</span>
+      <h1>Monliev Apps</h1>
+      <p class="lead">Kumpulan aplikasi Android yang ringan, bekerja offline, dan menjaga privasi data pengguna langsung di perangkat.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <div>
+          <div class="card-tag">Ibadah · v1.1.0</div>
+          <h2>PuasaKu</h2>
+          <p>Sahabat pengingat puasa sunnah (Senin–Kamis, Daud, Ayyamul Bidh, Syawal, Qadha), alarm sahur anti-terlewat, kalender Hijriah, dan pelacak istiqamah.</p>
+          <div class="pkg">com.nanditomonliev.puasaku</div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="./puasaku/">Halaman Aplikasi</a>
+          <a class="btn" href="./puasaku/privacy-policy.html">Privasi</a>
+          <a class="btn" href="./puasaku/terms.html">Ketentuan</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-tag">Utilitas · v1.0.0</div>
+          <h2>Dompet Barcode SPBU</h2>
+          <p>Simpan &amp; tampilkan QR/barcode BBM, data kendaraan, dan catatan pengisian BBM secara lokal dengan enkripsi AES-256 (SQLCipher) dan kunci biometrik.</p>
+          <div class="pkg">id.qrfix.app</div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="./dompet-barcode-spbu/">Halaman Aplikasi</a>
+          <a class="btn" href="./dompet-barcode-spbu/privacy-policy.html">Privasi</a>
+          <a class="btn" href="./dompet-barcode-spbu/terms.html">Ketentuan</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="support">
+      <div>
+        <strong style="display:block;margin-bottom:2px;">Bantuan &amp; Dukungan</strong>
+        <p>Untuk pertanyaan, masukan, atau laporan bug terkait aplikasi kami, hubungi kami melalui email.</p>
+      </div>
+      <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>
+    </section>
+
+    <footer>
+      <span>© 2026 Monliev Apps</span>
+      <span><a href="./app-ads.txt" style="color:var(--muted);text-decoration:none;">app-ads.txt</a></span>
+    </footer>
+  </div>
+</body>
+</html>
