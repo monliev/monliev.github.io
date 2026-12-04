@@ -4,97 +4,121 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PuasaKu — Sahabat Pengingat Puasa Sunnah</title>
-  <style>
-    :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --text: #1B2420;
-      --muted: #5C6B63;
-      --primary: #0E5A3E;
-      --border: #E6E3DC;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-    .back { display: inline-block; margin-bottom: 20px; color: var(--primary); text-decoration: none; font-size: 14px; font-weight: 600; }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--primary);
-      background: rgba(14, 90, 62, 0.1);
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-    }
-    h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.02em; }
-    .lead { color: var(--muted); margin: 0 0 28px; font-size: 16px; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 16px;
-    }
-    h2 { margin: 0 0 10px; font-size: 18px; }
-    ul { margin: 0; padding-left: 20px; color: var(--muted); }
-    li { margin-bottom: 6px; }
-    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
-    a.btn {
-      display: inline-block;
-      text-decoration: none;
-      padding: 10px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 14px;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-    }
-    a.btn.primary { background: var(--primary); color: #FFFFFF; border-color: var(--primary); }
-    footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
-  </style>
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <a class="back" href="../">&larr; Semua Aplikasi</a><br>
-    <span class="badge">Android App · v1.1.0</span>
-    <h1>PuasaKu</h1>
-    <p class="lead">Sahabat Pengingat Puasa Sunnah, Alarm Sahur, Kalender Hijriah, &amp; Pelacak Qadha — dirancang ringan, offline-first, dan ramah privasi.</p>
+  <div class="announcement">
+    PuasaKu v1.1.0 · Alarm sahur offline &amp; pelacak istiqamah 52 minggu.
+    <a href="../">Lihat semua aplikasi &rarr;</a>
+  </div>
 
-    <div class="card">
-      <h2>Fitur Utama</h2>
-      <ul>
-        <li>Alarm sahur &amp; pengingat Imsak, Berbuka, serta persiapan H-1 yang bekerja offline.</li>
-        <li>Kalender puasa Masehi &amp; Hijriah: Senin–Kamis, Puasa Daud, Ayyamul Bidh, Syawal, Arafah, Asyura, Sya'ban, Ramadhan, dan Qadha.</li>
-        <li>Pelacak Hutang Puasa (Qadha), Mode Udzur Syar'i, Heatmap 52 minggu, dan Lencana Istiqamah.</li>
-        <li>Panduan Niat &amp; Fiqh ringkas dalam Bahasa Indonesia, English, dan Melayu.</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h2>Bantuan &amp; Legal</h2>
-      <p style="margin:0;color:var(--muted);">
-        Punya pertanyaan, saran, atau kendala? Hubungi kami di
-        <a href="mailto:support@monliev.my.id" style="color:var(--primary);font-weight:600;">support@monliev.my.id</a>.
-      </p>
-      <div class="links">
-        <a class="btn primary" href="./privacy-policy.html">Kebijakan Privasi / Privacy Policy</a>
-        <a class="btn" href="./terms.html">Syarat &amp; Ketentuan / Terms</a>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">Semua Aplikasi</a>
+        <a href="./privacy-policy.html">Kebijakan Privasi</a>
+        <a href="./terms.html">Syarat &amp; Ketentuan</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:support@monliev.my.id">Bantuan</a>
       </div>
     </div>
+  </nav>
 
-    <footer>© 2026 PuasaKu · com.nanditomonliev.puasaku</footer>
-  </div>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Android App · v1.1.0</span>
+        <h1>PuasaKu</h1>
+        <p class="hero-sub">Sahabat pengingat puasa sunnah, alarm sahur anti-terlewat, kalender Hijriah, dan pelacak Qadha — dirancang tenang, offline-first, dan ramah privasi.</p>
+        <div class="hero-cta">
+          <a class="btn-ember" href="./privacy-policy.html">Kebijakan Privasi</a>
+          <a class="btn-outline" href="./terms.html">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+
+      <div class="spec-panel">
+        <div class="spec-header">
+          <span>Detail Aplikasi</span>
+          <span>PuasaKu</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Package ID</span>
+          <span class="spec-value">id.my.monliev.puasaku</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Versi</span>
+          <span class="spec-value">1.1.0</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Bahasa</span>
+          <span class="spec-value">ID · EN · MS</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Penyimpanan</span>
+          <span class="spec-value">100% Lokal (Isar)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-fog">
+    <div class="container">
+      <div class="section-head">
+        <h2>Fitur Utama</h2>
+        <p>Semua yang dibutuhkan untuk menjaga konsistensi puasa sunnah dan melunasi Qadha tanpa distraksi.</p>
+      </div>
+      <div class="principles-grid">
+        <div class="card">
+          <h3>Alarm Sahur &amp; Iftar</h3>
+          <p>Alarm sahur dengan suara pilihan, pengingat Imsak, waktu Berbuka, dan konfirmasi niat H-1 yang bekerja offline.</p>
+        </div>
+        <div class="card">
+          <h3>Kalender Hijriah &amp; Fiqh</h3>
+          <p>Mendukung Senin–Kamis, Puasa Daud, Ayyamul Bidh, Syawal, Arafah, Asyura, Sya'ban, Ramadhan, dan koreksi Hijriah ±2 hari.</p>
+        </div>
+        <div class="card">
+          <h3>Qadha, Udzur &amp; Istiqamah</h3>
+          <p>Pelacak hutang puasa Qadha, Mode Udzur Syar'i yang menjaga streak tetap utuh, heatmap 52 minggu, serta 16 lencana istiqamah.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="../" style="color:#ffffff;">monliev<span class="wordmark-dot"></span></a>
+          <p>PuasaKu — Sahabat Pengingat Puasa Sunnah.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Dokumen</h4>
+          <ul>
+            <li><a href="./privacy-policy.html">Kebijakan Privasi</a></li>
+            <li><a href="./terms.html">Syarat &amp; Ketentuan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Aplikasi Lain</h4>
+          <ul>
+            <li><a href="../dompet-barcode-spbu/">Dompet Barcode SPBU</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="mailto:support@monliev.my.id">support@monliev.my.id</a></li>
+            <li><a href="../app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PuasaKu · id.my.monliev.puasaku</span>
+        <span>monliev.my.id</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

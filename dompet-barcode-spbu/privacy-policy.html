@@ -4,93 +4,85 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kebijakan Privasi — Dompet Barcode SPBU</title>
-  <style>
-    :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --text: #1B2420;
-      --muted: #5C6B63;
-      --primary: #0E5A3E;
-      --border: #E6E3DC;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      margin-bottom: 24px;
-    }
-    h1 { margin: 0 0 6px; font-size: 28px; }
-    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--primary); }
-    p, li { color: var(--muted); font-size: 15px; }
-    ul { padding-left: 20px; }
-    .meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
-    a { color: var(--primary); }
-  </style>
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <p><a href="./index.html">&larr; Kembali ke Dompet Barcode SPBU</a></p>
-
-    <div class="card">
-      <h1>Kebijakan Privasi — Dompet Barcode SPBU</h1>
-      <p class="meta">Terakhir diperbarui: 29 November 2026 · Paket: <code>id.qrfix.app</code></p>
-
-      <p>Kebijakan ini menjelaskan bagaimana <strong>Dompet Barcode SPBU</strong> ("Aplikasi") menangani datamu. Singkatnya: data QR dan kendaraanmu tetap di HP kamu.</p>
-
-      <h2>1. Data yang Disimpan di Aplikasi</h2>
-      <p>Aplikasi menyimpan QR/barcode yang kamu masukkan sendiri, beserta data pendukung seperti nama kendaraan, plat nomor, jenis BBM, merk/warna, catatan pengisian BBM, serta foto kendaraan atau struk bila kamu menambahkannya. Aplikasi juga menyimpan pengaturan lokal seperti tema tampilan, harga acuan BBM, dan status persetujuan Syarat &amp; Ketentuan.</p>
-
-      <h2>2. Di Mana Data Disimpan</h2>
-      <p>Semua data QR, kendaraan, catatan BBM, dan foto disimpan hanya di penyimpanan internal perangkatmu dalam database terenkripsi <strong>AES-256 (SQLCipher)</strong>. Kami tidak punya server untuk menampung data pengguna, sehingga kami tidak dapat melihat, mengakses, atau memulihkan datamu.</p>
-
-      <h2>3. Data Pribadi yang Tidak Kami Kumpulkan, Iklan, dan Analitik/Diagnostik</h2>
-      <p>Kami tidak meminta akun, login, nama lengkap, nomor telepon, email, atau lokasi GPS.</p>
-      <p>Saat perangkat terhubung ke internet, Aplikasi menggunakan layanan pihak ketiga dari Google berikut:</p>
-      <ul>
-        <li><strong>Google AdMob:</strong> untuk menayangkan iklan guna mendukung pengembangan aplikasi gratis. Google AdMob dapat memproses informasi teknis perangkat (seperti ID iklan perangkat, alamat IP, dan interaksi iklan) sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</li>
-        <li><strong>Firebase Analytics &amp; Firebase Crashlytics:</strong> untuk mencatat statistik penggunaan fitur secara agregat/anonim dan laporan gangguan teknis (crash log, model perangkat, versi Android) agar kami dapat memperbaiki bug lebih cepat.</li>
-      </ul>
-      <p><strong>Data QR, plat nomor, nama kendaraan, catatan BBM, dan fotomu TIDAK PERNAH dikirim ke Google AdMob, Firebase Analytics, maupun Firebase Crashlytics.</strong></p>
-
-      <h2>4. Izin Perangkat</h2>
-      <ul>
-        <li><strong>Kamera (<code>CAMERA</code>):</strong> untuk memindai QR, atau mengambil foto kendaraan dan foto struk bila kamu memilih fitur tersebut.</li>
-        <li><strong>Galeri / Penyimpanan:</strong> untuk memilih gambar QR/foto, menyimpan hasil kartu cetak ke galeri, atau memilih dan menyimpan berkas cadangan.</li>
-        <li><strong>Biometrik (opsional):</strong> bila kamu mengaktifkan Kunci Aplikasi, verifikasi sidik jari/wajah ditangani langsung oleh sistem Android dan tidak pernah dibaca atau disimpan oleh Aplikasi.</li>
-      </ul>
-      <p>Gambar atau berkas yang dipilih diproses langsung di perangkat dan tidak dikirim ke server kami.</p>
-
-      <h2>5. Berbagi Data</h2>
-      <p>Kami tidak menjual, menyewakan, atau membagikan data QR-mu kepada pihak ketiga. Satu-satunya aktivitas berbagi terjadi saat kamu sendiri menampilkan QR ke petugas/mesin SPBU, membagikan gambar kartu cetak/PDF, atau mengirim berkas cadangan melalui aplikasi lain.</p>
-
-      <h2>6. Berkas Cadangan</h2>
-      <p>Fitur <strong>Cadangkan</strong> membuat berkas terenkripsi <strong>AES-256-GCM</strong> yang dilindungi kata sandi pilihanmu. Kendali penuh atas berkas tersebut ada padamu. Tetap simpan berkas dan kata sandi secara aman dan jangan bagikan kata sandi kepada orang yang tidak kamu percaya.</p>
-
-      <h2>7. Keamanan</h2>
-      <p>Data tersimpan terenkripsi di penyimpanan privat Aplikasi pada perangkatmu. Keamanannya juga bergantung pada perangkatmu, jadi aktifkan kunci layar HP atau fitur Kunci PIN Aplikasi dan perbarui sistem HP secara berkala.</p>
-
-      <h2>8. Menghapus Data</h2>
-      <p>Kamu bisa menghapus data kendaraan atau catatan BBM satu per satu di dalam Aplikasi, atau menghapus semua data secara permanen lewat <strong>Pengaturan HP &gt; Aplikasi &gt; Hapus Data</strong> atau dengan menghapus Aplikasi. Karena data hanya ada di perangkatmu, penghapusan bersifat permanen dan tidak bisa kami pulihkan.</p>
-
-      <h2>9. Anak-anak</h2>
-      <p>Aplikasi tidak ditujukan untuk anak di bawah usia <strong>17 tahun</strong> dan kami tidak sengaja mengumpulkan data pribadi mereka.</p>
-
-      <h2>10. Perubahan Kebijakan</h2>
-      <p>Kebijakan ini dapat diperbarui sewaktu-waktu. Perubahan penting akan diberitahukan di dalam Aplikasi, dan tanggal "Terakhir diperbarui" di atas akan diperbarui.</p>
-
-      <h2>11. Kontak</h2>
-      <p>Pertanyaan tentang privasi dapat dikirim ke <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">Semua Aplikasi</a>
+        <a href="./">Dompet Barcode SPBU</a>
+        <a href="./terms.html">Syarat &amp; Ketentuan</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:support@monliev.my.id">Hubungi</a>
+      </div>
     </div>
-  </div>
+  </nav>
+
+  <main class="legal-wrap">
+    <div class="container-narrow">
+      <p style="margin-bottom:20px;"><a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Kembali ke Dompet Barcode SPBU</a></p>
+
+      <article class="legal-card">
+        <h1>Kebijakan Privasi — Dompet Barcode SPBU</h1>
+        <p class="legal-meta">Terakhir diperbarui: 29 November 2026 · Paket: <code>id.qrfix.app</code></p>
+
+        <p>Kebijakan ini menjelaskan bagaimana <strong>Dompet Barcode SPBU</strong> ("Aplikasi") menangani datamu. Singkatnya: data QR dan kendaraanmu tetap di HP kamu.</p>
+
+        <h2>1. Data yang Disimpan di Aplikasi</h2>
+        <p>Aplikasi menyimpan QR/barcode yang kamu masukkan sendiri, beserta data pendukung seperti nama kendaraan, plat nomor, jenis BBM, merk/warna, catatan pengisian BBM, serta foto kendaraan atau struk bila kamu menambahkannya. Aplikasi juga menyimpan pengaturan lokal seperti tema tampilan, harga acuan BBM, dan status persetujuan Syarat &amp; Ketentuan.</p>
+
+        <h2>2. Di Mana Data Disimpan</h2>
+        <p>Semua data QR, kendaraan, catatan BBM, dan foto disimpan hanya di penyimpanan internal perangkatmu dalam database terenkripsi <strong>AES-256 (SQLCipher)</strong>. Kami tidak punya server untuk menampung data pengguna, sehingga kami tidak dapat melihat, mengakses, atau memulihkan datamu.</p>
+
+        <h2>3. Data Pribadi yang Tidak Kami Kumpulkan, Iklan, dan Analitik/Diagnostik</h2>
+        <p>Kami tidak meminta akun, login, nama lengkap, nomor telepon, email, atau lokasi GPS.</p>
+        <p>Saat perangkat terhubung ke internet, Aplikasi menggunakan layanan pihak ketiga dari Google berikut:</p>
+        <ul>
+          <li><strong>Google AdMob:</strong> untuk menayangkan iklan guna mendukung pengembangan aplikasi gratis. Google AdMob dapat memproses informasi teknis perangkat (seperti ID iklan perangkat, alamat IP, dan interaksi iklan) sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</li>
+          <li><strong>Firebase Analytics &amp; Firebase Crashlytics:</strong> untuk mencatat statistik penggunaan fitur secara agregat/anonim dan laporan gangguan teknis (crash log, model perangkat, versi Android) agar kami dapat memperbaiki bug lebih cepat.</li>
+        </ul>
+        <p><strong>Data QR, plat nomor, nama kendaraan, catatan BBM, dan fotomu TIDAK PERNAH dikirim ke Google AdMob, Firebase Analytics, maupun Firebase Crashlytics.</strong></p>
+
+        <h2>4. Izin Perangkat</h2>
+        <ul>
+          <li><strong>Kamera (<code>CAMERA</code>):</strong> untuk memindai QR, atau mengambil foto kendaraan dan foto struk bila kamu memilih fitur tersebut.</li>
+          <li><strong>Galeri / Penyimpanan:</strong> untuk memilih gambar QR/foto, menyimpan hasil kartu cetak ke galeri, atau memilih dan menyimpan berkas cadangan.</li>
+          <li><strong>Biometrik (opsional):</strong> bila kamu mengaktifkan Kunci Aplikasi, verifikasi sidik jari/wajah ditangani langsung oleh sistem Android dan tidak pernah dibaca atau disimpan oleh Aplikasi.</li>
+        </ul>
+        <p>Gambar atau berkas yang dipilih diproses langsung di perangkat dan tidak dikirim ke server kami.</p>
+
+        <h2>5. Berbagi Data</h2>
+        <p>Kami tidak menjual, menyewakan, atau membagikan data QR-mu kepada pihak ketiga. Satu-satunya aktivitas berbagi terjadi saat kamu sendiri menampilkan QR ke petugas/mesin SPBU, membagikan gambar kartu cetak/PDF, atau mengirim berkas cadangan melalui aplikasi lain.</p>
+
+        <h2>6. Berkas Cadangan</h2>
+        <p>Fitur <strong>Cadangkan</strong> membuat berkas terenkripsi <strong>AES-256-GCM</strong> yang dilindungi kata sandi pilihanmu. Kendali penuh atas berkas tersebut ada padamu. Tetap simpan berkas dan kata sandi secara aman dan jangan bagikan kata sandi kepada orang yang tidak kamu percaya.</p>
+
+        <h2>7. Keamanan</h2>
+        <p>Data tersimpan terenkripsi di penyimpanan privat Aplikasi pada perangkatmu. Keamanannya juga bergantung pada perangkatmu, jadi aktifkan kunci layar HP atau fitur Kunci PIN Aplikasi dan perbarui sistem HP secara berkala.</p>
+
+        <h2>8. Menghapus Data</h2>
+        <p>Kamu bisa menghapus data kendaraan atau catatan BBM satu per satu di dalam Aplikasi, atau menghapus semua data secara permanen lewat <strong>Pengaturan HP &gt; Aplikasi &gt; Hapus Data</strong> atau dengan menghapus Aplikasi. Karena data hanya ada di perangkatmu, penghapusan bersifat permanen dan tidak bisa kami pulihkan.</p>
+
+        <h2>9. Anak-anak</h2>
+        <p>Aplikasi tidak ditujukan untuk anak di bawah usia <strong>17 tahun</strong> dan kami tidak sengaja mengumpulkan data pribadi mereka.</p>
+
+        <h2>10. Perubahan Kebijakan</h2>
+        <p>Kebijakan ini dapat diperbarui sewaktu-waktu. Perubahan penting akan diberitahukan di dalam Aplikasi, dan tanggal "Terakhir diperbarui" di atas akan diperbarui.</p>
+
+        <h2>11. Kontak</h2>
+        <p>Pertanyaan tentang privasi dapat dikirim ke <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="padding-top:0;">
+      <span>© 2026 Dompet Barcode SPBU · id.qrfix.app</span>
+      <span><a href="../" style="color:var(--color-mist);text-decoration:none;">monliev.my.id</a></span>
+    </div>
+  </footer>
 </body>
 </html>

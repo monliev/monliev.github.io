@@ -4,110 +4,98 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kebijakan Privasi / Privacy Policy — PuasaKu</title>
-  <style>
-    :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --text: #1B2420;
-      --muted: #5C6B63;
-      --primary: #0E5A3E;
-      --border: #E6E3DC;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    .wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      margin-bottom: 24px;
-    }
-    h1 { margin: 0 0 6px; font-size: 28px; }
-    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--primary); }
-    p, li { color: var(--muted); font-size: 15px; }
-    ul { padding-left: 20px; }
-    .meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
-    a { color: var(--primary); }
-  </style>
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <p><a href="./index.html">&larr; Kembali ke PuasaKu</a></p>
-
-    <div class="card">
-      <h1>Kebijakan Privasi (Bahasa Indonesia)</h1>
-      <p class="meta">Terakhir diperbarui: 4 Desember 2026 · Aplikasi: PuasaKu (<code>com.nanditomonliev.puasaku</code>)</p>
-
-      <p>PuasaKu menghormati privasi Anda. Aplikasi ini dirancang dengan prinsip <strong>offline-first</strong> tanpa kewajiban membuat akun atau login.</p>
-
-      <h2>1. Data yang Disimpan Secara Lokal</h2>
-      <p>Seluruh jadwal puasa, jurnal puasa, catatan, target Qadha, status Mode Udzur Syar'i, lencana istiqamah, dan pengaturan alarm disimpan <strong>hanya secara lokal di perangkat Anda</strong> (menggunakan database Isar &amp; SharedPreferences). Pengembang tidak memiliki server untuk mengumpulkan atau membaca catatan ibadah pribadi Anda.</p>
-
-      <h2>2. Akses Lokasi (GPS)</h2>
-      <p>Izin lokasi (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) bersifat opsional dan hanya digunakan saat aplikasi dibuka (<em>foreground</em>) untuk menentukan koordinat kota guna menghitung waktu Imsak, Subuh, dan Maghrib secara akurat. Koordinat dikirim secara anonim ke layanan pihak ketiga berikut saat sinkronisasi jadwal:</p>
-      <ul>
-        <li><strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) untuk jadwal waktu sholat.</li>
-        <li><strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) untuk pencarian nama kota manual.</li>
-      </ul>
-      <p>Anda tetap dapat menggunakan PuasaKu tanpa izin GPS dengan memilih kota secara manual.</p>
-
-      <h2>3. Izin Alarm &amp; Notifikasi</h2>
-      <p>Izin <code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, dan <code>RECEIVE_BOOT_COMPLETED</code> hanya digunakan untuk membunyikan alarm sahur tepat waktu dan menampilkan pengingat puasa meski perangkat sedang terkunci atau baru dinyalakan ulang.</p>
-
-      <h2>4. Iklan (Google AdMob) &amp; Pembelian Dalam Aplikasi</h2>
-      <ul>
-        <li>Versi gratis menampilkan iklan melalui <strong>Google AdMob</strong> yang dapat menggunakan Google Advertising ID dan informasi perangkat non-pribadi sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</li>
-        <li>Pengguna dapat memilih pembelian sekali bayar (<em>Supporter / Bebas Iklan Selamanya</em>) melalui <strong>Google Play Billing</strong>. Pembayaran diproses sepenuhnya oleh Google Play; PuasaKu tidak menyimpan data kartu atau rekening Anda.</li>
-      </ul>
-
-      <h2>5. Cadangan (Auto-Backup) &amp; Penghapusan Data</h2>
-      <p>Jika Anda mengaktifkan fitur Auto-Backup atau Ekspor JSON/PDF, berkas cadangan disimpan secara lokal di perangkat Anda (termasuk salinan di folder <code>Downloads/PuasaKu</code>). Anda dapat menghapus seluruh data kapan saja dengan menghapus data aplikasi melalui Pengaturan Android atau mencopot pemasangan (<em>uninstall</em>) aplikasi.</p>
-
-      <h2>6. Privasi Anak</h2>
-      <p>PuasaKu tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah usia 13 tahun.</p>
-
-      <h2>7. Kontak</h2>
-      <p>Jika ada pertanyaan terkait kebijakan privasi ini, silakan hubungi kami melalui email: <a href="mailto:support@nanditomonliev.com">support@nanditomonliev.com</a>.</p>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">Semua Aplikasi</a>
+        <a href="./">PuasaKu</a>
+        <a href="./terms.html">Syarat &amp; Ketentuan</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:support@monliev.my.id">Hubungi</a>
+      </div>
     </div>
+  </nav>
 
-    <div class="card">
-      <h1>Privacy Policy (English)</h1>
-      <p class="meta">Last updated: December 4, 2026 · App: PuasaKu (<code>com.nanditomonliev.puasaku</code>)</p>
+  <main class="legal-wrap">
+    <div class="container-narrow">
+      <p style="margin-bottom:20px;"><a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Kembali ke PuasaKu</a></p>
 
-      <p>PuasaKu respects your privacy. The app is built <strong>offline-first</strong> and does not require account registration or login.</p>
+      <article class="legal-card">
+        <h1>Kebijakan Privasi (Bahasa Indonesia)</h1>
+        <p class="legal-meta">Terakhir diperbarui: 4 Desember 2026 · Aplikasi: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
 
-      <h2>1. Locally Stored Data</h2>
-      <p>All fasting schedules, fasting logs, notes, Qadha goals, Udzur pause periods, badges, and alarm preferences are stored <strong>solely on your device</strong>. The developer does not operate a backend server to collect or view your personal worship records.</p>
+        <p>PuasaKu menghormati privasi Anda. Aplikasi ini dirancang dengan prinsip <strong>offline-first</strong> tanpa kewajiban membuat akun atau login.</p>
 
-      <h2>2. Location Access (GPS)</h2>
-      <p>Location permissions (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) are optional and used only in the foreground to calculate accurate Imsak, Fajr, and Maghrib times. Coordinates may be sent anonymously to <strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) for prayer times and <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) for manual city search. You may also choose your city manually without granting GPS permission.</p>
+        <h2>1. Data yang Disimpan Secara Lokal</h2>
+        <p>Seluruh jadwal puasa, jurnal puasa, catatan, target Qadha, status Mode Udzur Syar'i, lencana istiqamah, dan pengaturan alarm disimpan <strong>hanya secara lokal di perangkat Anda</strong> (menggunakan database Isar &amp; SharedPreferences). Pengembang tidak memiliki server untuk mengumpulkan atau membaca catatan ibadah pribadi Anda.</p>
 
-      <h2>3. Alarms &amp; Notifications</h2>
-      <p>Notification, exact alarm, full-screen intent, and boot permissions are used exclusively to deliver timely Sahur alarms and fasting reminders reliably.</p>
+        <h2>2. Akses Lokasi (GPS)</h2>
+        <p>Izin lokasi (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) bersifat opsional dan hanya digunakan saat aplikasi dibuka (<em>foreground</em>) untuk menentukan koordinat kota guna menghitung waktu Imsak, Subuh, dan Maghrib secara akurat. Koordinat dikirim secara anonim ke layanan pihak ketiga berikut saat sinkronisasi jadwal:</p>
+        <ul>
+          <li><strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) untuk jadwal waktu sholat.</li>
+          <li><strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) untuk pencarian nama kota manual.</li>
+        </ul>
+        <p>Anda tetap dapat menggunakan PuasaKu tanpa izin GPS dengan memilih kota secara manual.</p>
 
-      <h2>4. Advertising (Google AdMob) &amp; In-App Purchases</h2>
-      <ul>
-        <li>The free version displays ads via <strong>Google AdMob</strong>, which may collect device identifiers (such as the Google Advertising ID) in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
-        <li>Optional one-time purchases (<em>Ad-Free Supporter</em>) are processed securely by <strong>Google Play Billing</strong>. PuasaKu never accesses your financial or card details.</li>
-      </ul>
+        <h2>3. Izin Alarm &amp; Notifikasi</h2>
+        <p>Izin <code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, dan <code>RECEIVE_BOOT_COMPLETED</code> hanya digunakan untuk membunyikan alarm sahur tepat waktu dan menampilkan pengingat puasa meski perangkat sedang terkunci atau baru dinyalakan ulang.</p>
 
-      <h2>5. Backups &amp; Data Deletion</h2>
-      <p>Local backups (JSON/PDF) are stored solely on your device. Because all app data is stored locally, you can delete your data at any time by clearing the app's storage in Android Settings or uninstalling PuasaKu.</p>
+        <h2>4. Iklan (Google AdMob) &amp; Pembelian Dalam Aplikasi</h2>
+        <ul>
+          <li>Versi gratis menampilkan iklan melalui <strong>Google AdMob</strong> yang dapat menggunakan Google Advertising ID dan informasi perangkat non-pribadi sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</li>
+          <li>Pengguna dapat memilih pembelian sekali bayar (<em>Supporter / Bebas Iklan Selamanya</em>) melalui <strong>Google Play Billing</strong>. Pembayaran diproses sepenuhnya oleh Google Play; PuasaKu tidak menyimpan data kartu atau rekening Anda.</li>
+        </ul>
 
-      <h2>6. Contact Us</h2>
-      <p>If you have questions about this Privacy Policy, please email <a href="mailto:support@nanditomonliev.com">support@nanditomonliev.com</a>.</p>
+        <h2>5. Cadangan (Auto-Backup) &amp; Penghapusan Data</h2>
+        <p>Jika Anda mengaktifkan fitur Auto-Backup atau Ekspor JSON/PDF, berkas cadangan disimpan secara lokal di perangkat Anda (termasuk salinan di folder <code>Downloads/PuasaKu</code>). Anda dapat menghapus seluruh data kapan saja dengan menghapus data aplikasi melalui Pengaturan Android atau mencopot pemasangan (<em>uninstall</em>) aplikasi.</p>
+
+        <h2>6. Privasi Anak</h2>
+        <p>PuasaKu tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah usia 13 tahun.</p>
+
+        <h2>7. Kontak</h2>
+        <p>Jika ada pertanyaan terkait kebijakan privasi ini, silakan hubungi kami melalui email: <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+      </article>
+
+      <article class="legal-card">
+        <h1>Privacy Policy (English)</h1>
+        <p class="legal-meta">Last updated: December 4, 2026 · App: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
+
+        <p>PuasaKu respects your privacy. The app is built <strong>offline-first</strong> and does not require account registration or login.</p>
+
+        <h2>1. Locally Stored Data</h2>
+        <p>All fasting schedules, fasting logs, notes, Qadha goals, Udzur pause periods, badges, and alarm preferences are stored <strong>solely on your device</strong>. The developer does not operate a backend server to collect or view your personal worship records.</p>
+
+        <h2>2. Location Access (GPS)</h2>
+        <p>Location permissions (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) are optional and used only in the foreground to calculate accurate Imsak, Fajr, and Maghrib times. Coordinates may be sent anonymously to <strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) for prayer times and <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) for manual city search. You may also choose your city manually without granting GPS permission.</p>
+
+        <h2>3. Alarms &amp; Notifications</h2>
+        <p>Notification, exact alarm, full-screen intent, and boot permissions are used exclusively to deliver timely Sahur alarms and fasting reminders reliably.</p>
+
+        <h2>4. Advertising (Google AdMob) &amp; In-App Purchases</h2>
+        <ul>
+          <li>The free version displays ads via <strong>Google AdMob</strong>, which may collect device identifiers (such as the Google Advertising ID) in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+          <li>Optional one-time purchases (<em>Ad-Free Supporter</em>) are processed securely by <strong>Google Play Billing</strong>. PuasaKu never accesses your financial or card details.</li>
+        </ul>
+
+        <h2>5. Backups &amp; Data Deletion</h2>
+        <p>Local backups (JSON/PDF) are stored solely on your device. Because all app data is stored locally, you can delete your data at any time by clearing the app's storage in Android Settings or uninstalling PuasaKu.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, please email <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+      </article>
     </div>
-  </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="padding-top:0;">
+      <span>© 2026 PuasaKu · id.my.monliev.puasaku</span>
+      <span><a href="../" style="color:var(--color-mist);text-decoration:none;">monliev.my.id</a></span>
+    </div>
+  </footer>
 </body>
 </html>
