@@ -1,25 +1,26 @@
+---
+---
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Monliev — Aplikasi Android Offline-First &amp; Ramah Privasi</title>
+  <title>Monliev Labs — Aplikasi Android Offline-First &amp; Ramah Privasi</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="announcement">
-    PuasaKu v1.1.0 · Dompet Barcode SPBU v1.0.0 · Brainwave v1.0 — dibangun offline-first tanpa login.
-    <a href="#apps">Lihat aplikasi &rarr;</a>
+    Monliev Labs — Koleksi aplikasi Android ringan, offline-first, dan ramah privasi.
+    <a href="#apps">Lihat katalog &rarr;</a>
   </div>
 
   <nav class="nav">
     <div class="container nav-inner">
-      <a class="wordmark" href="./">monliev<span class="wordmark-dot"></span></a>
+      <a class="wordmark" href="./">monliev labs<span class="wordmark-dot"></span></a>
       <div class="nav-links">
         <a href="#apps">Aplikasi</a>
         <a href="#prinsip">Prinsip</a>
-        <a href="./puasaku/privacy-policy.html">Privasi PuasaKu</a>
-        <a href="./dompet-barcode-spbu/privacy-policy.html">Privasi Barcode SPBU</a>
+        <a href="#dukungan">Dukungan</a>
       </div>
       <div class="nav-actions">
         <a class="btn-ember" href="mailto:support@monliev.my.id">Hubungi</a>
@@ -30,23 +31,23 @@
   <header class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="tag">Android Studio · monliev.my.id</span>
+        <span class="tag">Android Developer · monliev.my.id</span>
         <h1>Aplikasi harian yang tenang, cepat, dan bekerja offline.</h1>
-        <p class="hero-sub">Kami merancang alat bantu ibadah dan utilitas Android tanpa kewajiban akun — seluruh catatan pribadi Anda tersimpan lokal di perangkat.</p>
+        <p class="hero-sub">Kami membangun rangkaian aplikasi Android untuk ibadah, produktivitas, dan utilitas sehari-hari tanpa kewajiban akun — data Anda tetap di perangkat Anda.</p>
         <div class="hero-cta">
           <a class="btn-ember" href="#apps">Jelajahi Aplikasi</a>
-          <a class="btn-ghost" href="mailto:support@monliev.my.id">Dukungan pengguna <span class="arrow">&rarr;</span></a>
+          <a class="btn-ghost" href="#prinsip">Prinsip rekayasa <span class="arrow">&rarr;</span></a>
         </div>
       </div>
 
       <div class="spec-panel">
         <div class="spec-header">
-          <span>Ringkasan Portofolio</span>
+          <span>Ringkasan Studio</span>
           <span>Android</span>
         </div>
         <div class="spec-row">
-          <span class="spec-label">Aplikasi aktif</span>
-          <span class="spec-value">3 Aplikasi</span>
+          <span class="spec-label">Katalog aplikasi</span>
+          <span class="spec-value" id="app-count">3 Aplikasi</span>
         </div>
         <div class="spec-row">
           <span class="spec-label">Arsitektur data</span>
@@ -67,12 +68,19 @@
   <section id="apps" class="section-fog">
     <div class="container">
       <div class="section-head">
-        <h2>Aplikasi yang kami bangun</h2>
-        <p>Setiap aplikasi difokuskan pada satu kebutuhan nyata, bebas kebisingan visual, dan memiliki dokumen privasi masing-masing.</p>
+        <h2>Katalog Aplikasi</h2>
+        <p>Setiap aplikasi dirancang fokus pada satu kebutuhan nyata, lengkap dengan halaman detail, galeri tampilan, dan dokumen privasi masing-masing.</p>
       </div>
 
-      <div class="app-grid">
-        <article class="card">
+      <div class="filter-bar" role="tablist" aria-label="Filter kategori aplikasi">
+        <button class="filter-btn active" data-filter="all" type="button">Semua</button>
+        <button class="filter-btn" data-filter="ibadah" type="button">Ibadah</button>
+        <button class="filter-btn" data-filter="utilitas" type="button">Utilitas</button>
+        <button class="filter-btn" data-filter="wellness" type="button">Fokus &amp; Tidur</button>
+      </div>
+
+      <div class="app-grid" id="apps-grid">
+        <article class="card" data-category="ibadah">
           <div>
             <div class="card-meta">
               <span class="tag">Ibadah · v1.1.0</span>
@@ -87,17 +95,17 @@
             </ul>
           </div>
           <div class="card-actions">
-            <a class="btn-ember" href="./puasaku/">Halaman Aplikasi</a>
+            <a class="btn-ember" href="./puasaku/">Lihat Detail</a>
             <a class="btn-outline" href="./puasaku/privacy-policy.html">Privasi</a>
             <a class="btn-ghost" href="./puasaku/terms.html">Ketentuan <span class="arrow">&rarr;</span></a>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="utilitas">
           <div>
             <div class="card-meta">
               <span class="tag">Utilitas · v1.0.0</span>
-              <span class="pkg-id">id.qrfix.app</span>
+              <span class="pkg-id">id.my.monliev.barcodespbu</span>
             </div>
             <h3>Dompet Barcode SPBU</h3>
             <p>Simpan &amp; tampilkan QR/barcode BBM untuk beberapa kendaraan secara cepat di SPBU, lengkap dengan catatan pengisian BBM dan enkripsi lokal.</p>
@@ -108,13 +116,13 @@
             </ul>
           </div>
           <div class="card-actions">
-            <a class="btn-ember" href="./dompet-barcode-spbu/">Halaman Aplikasi</a>
+            <a class="btn-ember" href="./dompet-barcode-spbu/">Lihat Detail</a>
             <a class="btn-outline" href="./dompet-barcode-spbu/privacy-policy.html">Privasi</a>
             <a class="btn-ghost" href="./dompet-barcode-spbu/terms.html">Ketentuan <span class="arrow">&rarr;</span></a>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="wellness">
           <div>
             <div class="card-meta">
               <span class="tag">Fokus &amp; Tidur · v1.0</span>
@@ -129,7 +137,7 @@
             </ul>
           </div>
           <div class="card-actions">
-            <a class="btn-ember" href="./brainwave/">Halaman Aplikasi</a>
+            <a class="btn-ember" href="./brainwave/">Lihat Detail</a>
             <a class="btn-outline" href="./brainwave/privacy-policy.html">Privasi</a>
             <a class="btn-ghost" href="./brainwave/terms.html">Ketentuan <span class="arrow">&rarr;</span></a>
           </div>
@@ -149,27 +157,27 @@
         <div class="principle-item">
           <div class="principle-num">01</div>
           <h3>Offline-First</h3>
-          <p>Fungsi inti tetap berjalan lancar tanpa sinyal internet — baik saat sahur dini hari maupun saat antre di SPBU.</p>
+          <p>Fungsi inti tetap berjalan lancar tanpa sinyal internet — baik saat sahur dini hari, saat fokus bekerja, maupun saat antre di SPBU.</p>
         </div>
         <div class="principle-item">
           <div class="principle-num">02</div>
           <h3>Privasi Tanpa Server</h3>
-          <p>Data ibadah, QR kendaraan, dan catatan harian hanya disimpan di penyimpanan lokal perangkat Anda.</p>
+          <p>Data ibadah, QR kendaraan, dan riwayat sesi hanya disimpan di penyimpanan lokal perangkat Anda tanpa perlu login.</p>
         </div>
         <div class="principle-item">
           <div class="principle-num">03</div>
           <h3>Transparan &amp; Terawat</h3>
-          <p>Izin perangkat dibatasi seperlunya, dilengkapi fitur cadangan lokal dan dukungan langsung melalui email.</p>
+          <p>Izin perangkat dibatasi seperlunya, dilengkapi fitur cadangan lokal dan dukungan langsung melalui email resmi.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <footer class="footer">
+  <footer id="dukungan" class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="wordmark" href="./" style="color:#ffffff;">monliev<span class="wordmark-dot"></span></a>
+          <a class="wordmark" href="./" style="color:#ffffff;">monliev labs<span class="wordmark-dot"></span></a>
           <p>Pengembang independen aplikasi Android yang ringkas, fungsional, dan menghormati privasi pengguna.</p>
         </div>
         <div class="footer-col">
@@ -184,10 +192,8 @@
           <h4>Legal</h4>
           <ul>
             <li><a href="./puasaku/privacy-policy.html">Privasi PuasaKu</a></li>
-            <li><a href="./puasaku/terms.html">Ketentuan PuasaKu</a></li>
             <li><a href="./dompet-barcode-spbu/privacy-policy.html">Privasi Barcode SPBU</a></li>
             <li><a href="./brainwave/privacy-policy.html">Privasi Brainwave</a></li>
-            <li><a href="./brainwave/terms.html">Ketentuan Brainwave</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -199,10 +205,30 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Monliev · monliev.my.id</span>
+        <span>© 2026 Monliev Labs · monliev.my.id</span>
         <span>Built for Android</span>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('#apps-grid .card'));
+      const countEl = document.getElementById('app-count');
+      if (countEl) countEl.textContent = cards.length + ' Aplikasi';
+
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          buttons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.dataset.filter;
+          cards.forEach((card) => {
+            card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

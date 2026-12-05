@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -14,11 +16,12 @@
 
   <nav class="nav">
     <div class="container nav-inner">
-      <a class="wordmark" href="../">monliev<span class="wordmark-dot"></span></a>
+      <a class="wordmark" href="../">monliev labs<span class="wordmark-dot"></span></a>
       <div class="nav-links">
         <a href="../">Semua Aplikasi</a>
-        <a href="./privacy-policy.html">Kebijakan Privasi</a>
-        <a href="./terms.html">Syarat &amp; Ketentuan</a>
+        <a href="#tampilan">Tampilan</a>
+        <a href="./privacy-policy.html">Privasi</a>
+        <a href="./terms.html">Ketentuan</a>
       </div>
       <div class="nav-actions">
         <a class="btn-ember" href="mailto:support@monliev.my.id">Bantuan</a>
@@ -33,8 +36,9 @@
         <h1>Dompet Barcode SPBU</h1>
         <p class="hero-sub">Simpan &amp; tampilkan QR/barcode BBM untuk kendaraanmu secara cepat dan offline, lengkap dengan catatan pengisian BBM dan keamanan enkripsi lokal.</p>
         <div class="hero-cta">
-          <a class="btn-ember" href="./privacy-policy.html">Kebijakan Privasi</a>
-          <a class="btn-outline" href="./terms.html">Syarat &amp; Ketentuan</a>
+          <a class="btn-ember" href="#tampilan">Lihat Tampilan</a>
+          <a class="btn-outline" href="./privacy-policy.html">Kebijakan Privasi</a>
+          <a class="btn-ghost" href="./terms.html">Ketentuan <span class="arrow">&rarr;</span></a>
         </div>
       </div>
 
@@ -45,7 +49,7 @@
         </div>
         <div class="spec-row">
           <span class="spec-label">Package ID</span>
-          <span class="spec-value">id.qrfix.app</span>
+          <span class="spec-value">id.my.monliev.barcodespbu</span>
         </div>
         <div class="spec-row">
           <span class="spec-label">Versi</span>
@@ -63,7 +67,42 @@
     </div>
   </header>
 
-  <section class="section-fog">
+  <section id="tampilan" class="section-fog">
+    <div class="container">
+      <div class="section-head">
+        <h2>Tampilan Aplikasi</h2>
+        <p>Klik gambar untuk melihat detail layar lebih besar.</p>
+      </div>
+
+      {% assign shots = site.static_files | where_exp: "f", "f.path contains '/dompet-barcode-spbu/screenshots/'" | sort: "name" %}
+      {% assign has_shots = false %}
+      <div class="gallery-strip">
+        {% for f in shots %}
+          {% assign ext = f.extname | downcase %}
+          {% if ext == '.png' or ext == '.jpg' or ext == '.jpeg' or ext == '.webp' %}
+            {% assign has_shots = true %}
+            {% assign clean_label = f.basename | replace: '_', ' ' | replace: '-', ' ' %}
+            <div class="mockup-item" data-full="{{ f.path | relative_url }}" data-caption="{{ clean_label }}">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <img src="{{ f.path | relative_url }}" alt="{{ clean_label }}" loading="lazy">
+                </div>
+              </div>
+              <div class="mockup-caption">{{ clean_label }}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% unless has_shots %}
+        <div class="gallery-empty">
+          Upload file screenshot HP (`.png` / `.jpg` / `.webp`) ke folder <code>dompet-barcode-spbu/screenshots/</code> di repo GitHub Pages — gambar akan tampil otomatis di sini dalam bingkai mockup HP.
+        </div>
+      {% endunless %}
+    </div>
+  </section>
+
+  <section class="section-paper">
     <div class="container">
       <div class="section-head">
         <h2>Fitur Utama</h2>
@@ -90,7 +129,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="wordmark" href="../" style="color:#ffffff;">monliev<span class="wordmark-dot"></span></a>
+          <a class="wordmark" href="../" style="color:#ffffff;">monliev labs<span class="wordmark-dot"></span></a>
           <p>Aplikasi independen, tidak berafiliasi dengan PT Pertamina (Persero) maupun MyPertamina.</p>
         </div>
         <div class="footer-col">
@@ -104,6 +143,7 @@
           <h4>Aplikasi Lain</h4>
           <ul>
             <li><a href="../puasaku/">PuasaKu</a></li>
+            <li><a href="../brainwave/">Brainwave — Sleep &amp; Focus</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -115,10 +155,39 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Dompet Barcode SPBU · id.qrfix.app</span>
+        <span>© 2026 Dompet Barcode SPBU · id.my.monliev.barcodespbu</span>
         <span>monliev.my.id</span>
       </div>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" type="button">Tutup &times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+      document.querySelectorAll('.mockup-item').forEach((item) => {
+        item.addEventListener('click', () => {
+          img.src = item.dataset.full;
+          img.alt = item.dataset.caption;
+          cap.textContent = item.dataset.caption;
+          lb.classList.add('open');
+        });
+      });
+      const close = () => lb.classList.remove('open');
+      closeBtn.addEventListener('click', close);
+      lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
 </body>
 </html>
