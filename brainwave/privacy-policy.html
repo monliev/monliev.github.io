@@ -22,10 +22,16 @@
   </nav>
 
   <main class="legal-wrap">
-    <div class="container-narrow">
-      <p style="margin-bottom:20px;"><a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Back to Brainwave</a></p>
+    <div class="container-narrow" data-lang-root data-default-lang="en">
+      <div class="legal-toolbar">
+        <a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Back to Brainwave</a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-set-lang="id" aria-pressed="false">Indonesia</button>
+          <button type="button" class="lang-btn active" data-set-lang="en" aria-pressed="true">English</button>
+        </div>
+      </div>
 
-      <article class="legal-card">
+      <article class="legal-card" data-lang="en">
         <h1>Privacy Policy — Brainwave: Sleep &amp; Focus</h1>
         <p class="legal-meta">Last updated: December 5, 2026 · Package: <code>id.my.monliev.brainwave</code> · Developer: Monliev Labs</p>
 
@@ -65,6 +71,47 @@
         <h2>8. Contact Us</h2>
         <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
       </article>
+
+      <article class="legal-card is-hidden" data-lang="id">
+        <h1>Kebijakan Privasi — Brainwave: Sleep &amp; Focus</h1>
+        <p class="legal-meta">Diperbarui: 5 Desember 2026 · Paket: <code>id.my.monliev.brainwave</code> · Pengelola: Monliev Labs</p>
+
+        <p><strong>Brainwave — Sleep &amp; Focus</strong> adalah aplikasi Android binaural beats dan mindfulness yang dirancang bekerja offline tanpa kewajiban membuat akun. Halaman ini menjelaskan bagaimana data ditangani saat Anda menggunakan aplikasi.</p>
+
+        <h2>1. Data yang Disimpan Lokal di Perangkat</h2>
+        <p>Riwayat sesi, streak harian, jadwal alarm tidur, preset favorit, dan preferensi tema disimpan <strong>hanya secara lokal di perangkat Anda</strong> menggunakan Android Room Database dan DataStore Preferences. Kami tidak memiliki server backend untuk menyimpan atau membaca riwayat penggunaan pribadi Anda.</p>
+
+        <h2>2. Data yang Tidak Kami Kumpulkan</h2>
+        <ul>
+          <li>Tidak memerlukan pendaftaran akun, nama, nomor telepon, atau email pribadi.</li>
+          <li>Tidak mengakses GPS atau lokasi presisi.</li>
+          <li>Tidak mengakses mikrofon atau rekaman audio.</li>
+          <li>Tidak mengumpulkan data medis, biometrik, atau sensor tahap tidur.</li>
+        </ul>
+
+        <h2>3. Layanan Pihak Ketiga (Iklan, Diagnostik &amp; Pembelian)</h2>
+        <p>Saat perangkat terhubung ke internet, aplikasi menggunakan layanan Google berikut:</p>
+        <ul>
+          <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> menampilkan iklan pada versi gratis dan mengelola persetujuan privasi bila diwajibkan (seperti EEA/UK). AdMob dapat memproses Advertising ID dan sinyal teknis interaksi iklan sesuai <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Kebijakan Mitra Google</a>.</li>
+          <li><strong>Firebase Crashlytics:</strong> mengumpulkan log error teknis anonim (model perangkat, versi Android, stack trace) untuk membantu memperbaiki bug dan stabilitas.</li>
+          <li><strong>Google Play Billing:</strong> memproses peningkatan Premium secara aman. Kami tidak pernah mengakses atau menyimpan detail kartu pembayaran Anda.</li>
+        </ul>
+
+        <h2>4. Penafian Informasi Kesehatan</h2>
+        <p>Brainwave — Sleep &amp; Focus menyediakan audio sintetis untuk relaksasi, fokus, dan dukungan tidur. <strong>Aplikasi ini bukan alat medis</strong> dan tidak mengumpulkan, mendiagnosis, atau mengirimkan data kesehatan maupun biometrik.</p>
+
+        <h2>5. Privasi Anak</h2>
+        <p>Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak sengaja mengumpulkan informasi pribadi dari anak-anak.</p>
+
+        <h2>6. Penghapusan Data &amp; Hak Anda</h2>
+        <p>Karena seluruh preferensi, alarm, dan statistik sesi tersimpan lokal di perangkat, Anda dapat menghapus semua data kapan saja lewat <strong>Pengaturan Android &gt; Aplikasi &gt; Brainwave &gt; Hapus Penyimpanan</strong> atau dengan menghapus aplikasi. Kami tidak menjual data pribadi.</p>
+
+        <h2>7. Perubahan Kebijakan</h2>
+        <p>Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu. Perubahan penting akan ditandai pada tanggal "Diperbarui" di bagian atas halaman ini.</p>
+
+        <h2>8. Kontak</h2>
+        <p>Jika ada pertanyaan terkait Kebijakan Privasi ini, hubungi kami di <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+      </article>
     </div>
   </main>
 
@@ -74,5 +121,6 @@
       <span><a href="../" style="color:var(--color-mist);text-decoration:none;">monliev.my.id</a></span>
     </div>
   </footer>
+  <script src="../lang-toggle.js"></script>
 </body>
 </html>

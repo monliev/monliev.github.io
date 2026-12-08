@@ -414,6 +414,46 @@ html, body {
   border-radius: 6px;
   color: var(--color-ink);
 }
+.legal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  background: var(--color-fog);
+  border: 1px solid var(--color-mist);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+.lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--color-graphite);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.lang-btn:hover {
+  color: var(--color-ink);
+}
+.lang-btn.active {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+[data-lang].is-hidden {
+  display: none;
+}
 
 /* Filter Chips */
 .filter-bar {

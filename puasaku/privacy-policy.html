@@ -22,10 +22,16 @@
   </nav>
 
   <main class="legal-wrap">
-    <div class="container-narrow">
-      <p style="margin-bottom:20px;"><a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Kembali ke PuasaKu</a></p>
+    <div class="container-narrow" data-lang-root data-default-lang="id">
+      <div class="legal-toolbar">
+        <a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Kembali ke PuasaKu</a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-set-lang="id" aria-pressed="true">Indonesia</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
 
-      <article class="legal-card">
+      <article class="legal-card" data-lang="id">
         <h1>Kebijakan Privasi (Bahasa Indonesia)</h1>
         <p class="legal-meta">Terakhir diperbarui: 7 Desember 2026 · Aplikasi: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
 
@@ -62,7 +68,7 @@
         <p>Jika ada pertanyaan terkait kebijakan privasi ini, silakan hubungi kami melalui email: <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
       </article>
 
-      <article class="legal-card">
+      <article class="legal-card is-hidden" data-lang="en">
         <h1>Privacy Policy (English)</h1>
         <p class="legal-meta">Last updated: December 7, 2026 · App: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
 
@@ -99,5 +105,6 @@
       <span><a href="../" style="color:var(--color-mist);text-decoration:none;">monliev.my.id</a></span>
     </div>
   </footer>
+  <script src="../lang-toggle.js"></script>
 </body>
 </html>

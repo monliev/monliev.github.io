@@ -22,10 +22,16 @@
   </nav>
 
   <main class="legal-wrap">
-    <div class="container-narrow">
-      <p style="margin-bottom:20px;"><a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Kembali ke Dompet Barcode SPBU</a></p>
+    <div class="container-narrow" data-lang-root data-default-lang="id">
+      <div class="legal-toolbar">
+        <a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Kembali ke Dompet Barcode SPBU</a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-set-lang="id" aria-pressed="true">Indonesia</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
 
-      <article class="legal-card">
+      <article class="legal-card" data-lang="id">
         <h1>Kebijakan Privasi — Dompet Barcode SPBU</h1>
         <p class="legal-meta">Diperbarui: 6 Desember 2026 · Paket: <code>id.my.monliev.barcodespbu</code> · Pengelola: Monliev Labs</p>
 
@@ -66,6 +72,48 @@
 
         <p><strong>Kontak:</strong> <a href="mailto:support@monliev.my.id">support@monliev.my.id</a></p>
       </article>
+
+      <article class="legal-card is-hidden" data-lang="en">
+        <h1>Privacy Policy — Dompet Barcode SPBU</h1>
+        <p class="legal-meta">Last updated: December 6, 2026 · Package: <code>id.my.monliev.barcodespbu</code> · Developer: Monliev Labs</p>
+
+        <p><strong>Dompet Barcode SPBU</strong> is operated by <strong>Monliev Labs</strong>. This page explains what data is stored, where it is kept, and what leaves your device.</p>
+
+        <h2>1. Data Stored</h2>
+        <p>QR codes you add, vehicle names, license plates, fuel types, make and color, refueling logs, and vehicle or receipt photos if you choose to attach them. The app also saves preferences such as theme, language, reference fuel prices, and terms consent.</p>
+
+        <h2>2. Where Data Is Stored</h2>
+        <p>Everything is stored in your phone's internal storage inside an encrypted database. We do not operate a backend server for user data, so we cannot view or recover it. Data remains on your device until you delete it or uninstall the app.</p>
+
+        <h2>3. What Leaves Your Device</h2>
+        <p>When online (after you accept the terms on the welcome screen), the app uses Google services:</p>
+        <ul>
+          <li><strong>Google AdMob</strong> displays ads. AdMob may process device advertising identifiers (<em>Advertising ID</em>), ad interactions, IP-based approximate location, and diagnostics for ad delivery, measurement, and fraud prevention.</li>
+          <li><strong>Firebase Analytics</strong> records aggregated feature usage and IP-based approximate location. <strong>Firebase Crashlytics</strong> sends crash logs and performance diagnostics (device model, Android version).</li>
+        </ul>
+        <p>Your QR contents, license plates, vehicle names, fuel logs, and photos are never included in these transmissions. Data processed by Google is governed by <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's Partner Sites Policy</a>. You can opt out of personalized ads via <strong>Android Settings &gt; Google &gt; Ads</strong>.</p>
+
+        <h2>4. Permissions Requested</h2>
+        <ul>
+          <li><strong>Camera:</strong> scan QR codes or take vehicle/receipt photos.</li>
+          <li><strong>Gallery or storage:</strong> pick images, save printable cards, and export/import local backup files.</li>
+          <li><strong>Biometrics (optional):</strong> if you enable app lock. Fingerprints or face data are handled solely by Android.</li>
+        </ul>
+
+        <h2>5. Deleting Your Data</h2>
+        <p>Delete individual vehicles or fuel logs inside the app, or clear everything permanently via <strong>Android Settings &gt; Apps &gt; Clear Storage</strong> or by uninstalling the app.</p>
+
+        <h2>6. Your Rights</h2>
+        <p>Under Indonesia's Personal Data Protection Law (UU No. 27 of 2022), you have the right to access, correct, delete, and withdraw consent for your personal data. Local data can be managed directly in the app; for Google-processed data or other inquiries, email <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+
+        <h2>7. Children</h2>
+        <p>This app is not intended for children under <strong>18 years old</strong>, and we do not knowingly collect their data.</p>
+
+        <h2>8. Policy Updates</h2>
+        <p>When this policy changes, the "Last updated" date above will be updated and major changes will be announced in the app.</p>
+
+        <p><strong>Contact:</strong> <a href="mailto:support@monliev.my.id">support@monliev.my.id</a></p>
+      </article>
     </div>
   </main>
 
@@ -75,5 +123,6 @@
       <span><a href="../" style="color:var(--color-mist);text-decoration:none;">monliev.my.id</a></span>
     </div>
   </footer>
+  <script src="../lang-toggle.js"></script>
 </body>
 </html>
