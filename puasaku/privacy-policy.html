@@ -27,15 +27,15 @@
 
       <article class="legal-card">
         <h1>Kebijakan Privasi (Bahasa Indonesia)</h1>
-        <p class="legal-meta">Terakhir diperbarui: 4 Desember 2026 · Aplikasi: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
+        <p class="legal-meta">Terakhir diperbarui: 7 Desember 2026 · Aplikasi: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
 
         <p>PuasaKu menghormati privasi Anda. Aplikasi ini dirancang dengan prinsip <strong>offline-first</strong> tanpa kewajiban membuat akun atau login.</p>
 
         <h2>1. Data yang Disimpan Secara Lokal</h2>
         <p>Seluruh jadwal puasa, jurnal puasa, catatan, target Qadha, status Mode Udzur Syar'i, lencana istiqamah, dan pengaturan alarm disimpan <strong>hanya secara lokal di perangkat Anda</strong> (menggunakan database Isar &amp; SharedPreferences). Pengembang tidak memiliki server untuk mengumpulkan atau membaca catatan ibadah pribadi Anda.</p>
 
-        <h2>2. Akses Lokasi (GPS)</h2>
-        <p>Izin lokasi (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) bersifat opsional dan hanya digunakan saat aplikasi dibuka (<em>foreground</em>) untuk menentukan koordinat kota guna menghitung waktu Imsak, Subuh, dan Maghrib secara akurat. Koordinat dikirim secara anonim ke layanan pihak ketiga berikut saat sinkronisasi jadwal:</p>
+        <h2>2. Akses Lokasi (Perkiraan Kota)</h2>
+        <p>Izin lokasi (<code>ACCESS_COARSE_LOCATION</code>) bersifat opsional dan hanya digunakan saat aplikasi dibuka (<em>foreground</em>) setelah persetujuan Anda untuk menentukan koordinat perkiraan kota guna menghitung waktu Imsak, Subuh, dan Maghrib. Koordinat yang dibulatkan dikirim secara anonim ke layanan pihak ketiga berikut saat sinkronisasi jadwal:</p>
         <ul>
           <li><strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) untuk jadwal waktu sholat.</li>
           <li><strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) untuk pencarian nama kota manual.</li>
@@ -45,9 +45,10 @@
         <h2>3. Izin Alarm &amp; Notifikasi</h2>
         <p>Izin <code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, dan <code>RECEIVE_BOOT_COMPLETED</code> hanya digunakan untuk membunyikan alarm sahur tepat waktu dan menampilkan pengingat puasa meski perangkat sedang terkunci atau baru dinyalakan ulang.</p>
 
-        <h2>4. Iklan (Google AdMob) &amp; Pembelian Dalam Aplikasi</h2>
+        <h2>4. Iklan (Google AdMob), Analitik &amp; Pembelian Dalam Aplikasi</h2>
         <ul>
-          <li>Versi gratis menampilkan iklan melalui <strong>Google AdMob</strong> yang dapat menggunakan Google Advertising ID dan informasi perangkat non-pribadi sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</li>
+          <li>Versi gratis menampilkan iklan melalui <strong>Google AdMob</strong> (setelah proses persetujuan Google UMP) yang dapat memproses Google Advertising ID, interaksi iklan, dan informasi perangkat sesuai <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Kebijakan Mitra Google</a>.</li>
+          <li><strong>Firebase Analytics</strong> digunakan untuk memahami penggunaan fitur secara agregat, <strong>Firebase Crashlytics</strong> mengirimkan log error dan info perangkat/versi OS untuk perbaikan bug, serta <strong>Firebase Cloud Messaging (FCM)</strong> digunakan untuk mengirim notifikasi pengingat/pengumuman opsional. Catatan ibadah pribadi Anda tidak pernah dikirim ke Firebase.</li>
           <li>Pengguna dapat memilih pembelian sekali bayar (<em>Supporter / Bebas Iklan Selamanya</em>) melalui <strong>Google Play Billing</strong>. Pembayaran diproses sepenuhnya oleh Google Play; PuasaKu tidak menyimpan data kartu atau rekening Anda.</li>
         </ul>
 
@@ -63,22 +64,23 @@
 
       <article class="legal-card">
         <h1>Privacy Policy (English)</h1>
-        <p class="legal-meta">Last updated: December 4, 2026 · App: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
+        <p class="legal-meta">Last updated: December 7, 2026 · App: PuasaKu (<code>id.my.monliev.puasaku</code>)</p>
 
         <p>PuasaKu respects your privacy. The app is built <strong>offline-first</strong> and does not require account registration or login.</p>
 
         <h2>1. Locally Stored Data</h2>
         <p>All fasting schedules, fasting logs, notes, Qadha goals, Udzur pause periods, badges, and alarm preferences are stored <strong>solely on your device</strong>. The developer does not operate a backend server to collect or view your personal worship records.</p>
 
-        <h2>2. Location Access (GPS)</h2>
-        <p>Location permissions (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) are optional and used only in the foreground to calculate accurate Imsak, Fajr, and Maghrib times. Coordinates may be sent anonymously to <strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) for prayer times and <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) for manual city search. You may also choose your city manually without granting GPS permission.</p>
+        <h2>2. Location Access (Approximate City)</h2>
+        <p>Approximate location permission (<code>ACCESS_COARSE_LOCATION</code>) is optional and used only in the foreground after your consent to calculate Imsak, Fajr, and Maghrib times. Rounded coordinates may be sent anonymously to <strong>AlAdhan API</strong> (<code>api.aladhan.com</code>) for prayer times and <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) for manual city search. You may also choose your city manually without granting location permission.</p>
 
         <h2>3. Alarms &amp; Notifications</h2>
         <p>Notification, exact alarm, full-screen intent, and boot permissions are used exclusively to deliver timely Sahur alarms and fasting reminders reliably.</p>
 
-        <h2>4. Advertising (Google AdMob) &amp; In-App Purchases</h2>
+        <h2>4. Advertising (Google AdMob), Analytics &amp; In-App Purchases</h2>
         <ul>
-          <li>The free version displays ads via <strong>Google AdMob</strong>, which may collect device identifiers (such as the Google Advertising ID) in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+          <li>The free version displays ads via <strong>Google AdMob</strong> (gated by Google UMP consent), which may process device identifiers (such as the Google Advertising ID) in accordance with <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's Partner Sites Policy</a>.</li>
+          <li><strong>Firebase Analytics</strong> measures aggregated feature usage, <strong>Firebase Crashlytics</strong> collects crash logs and device/OS diagnostics to improve stability, and <strong>Firebase Cloud Messaging (FCM)</strong> delivers optional reminder/announcement notifications. Your personal fasting logs are never sent to Firebase.</li>
           <li>Optional one-time purchases (<em>Ad-Free Supporter</em>) are processed securely by <strong>Google Play Billing</strong>. PuasaKu never accesses your financial or card details.</li>
         </ul>
 
