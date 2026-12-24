@@ -22,10 +22,16 @@
   </nav>
 
   <main class="legal-wrap">
-    <div class="container-narrow">
-      <p style="margin-bottom:20px;"><a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Back to Brainwave</a></p>
+    <div class="container-narrow" data-lang-root data-default-lang="en">
+      <div class="legal-toolbar">
+        <a class="btn-ghost" href="./"><span class="arrow">&larr;</span> Back to Brainwave</a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-set-lang="id" aria-pressed="false">Indonesia</button>
+          <button type="button" class="lang-btn active" data-set-lang="en" aria-pressed="true">English</button>
+        </div>
+      </div>
 
-      <article class="legal-card">
+      <article class="legal-card" data-lang="en">
         <h1>Terms of Service — Brainwave: Sleep &amp; Focus</h1>
         <p class="legal-meta">Last updated: December 5, 2026 · Package: <code>id.my.monliev.brainwave</code> · Developer: Monliev Labs</p>
 
@@ -56,6 +62,38 @@
         <h2>7. Privacy &amp; Contact</h2>
         <p>Data practices are described in our <a href="./privacy-policy.html">Privacy Policy</a>. For support or inquiries, contact <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
       </article>
+
+      <article class="legal-card is-hidden" data-lang="id">
+        <h1>Syarat &amp; Ketentuan — Brainwave: Sleep &amp; Focus</h1>
+        <p class="legal-meta">Diperbarui: 5 Desember 2026 · Paket: <code>id.my.monliev.brainwave</code> · Pengelola: Monliev Labs</p>
+
+        <h2>1. Penerimaan Syarat</h2>
+        <p>Dengan memasang atau menggunakan <strong>Brainwave — Sleep &amp; Focus</strong> ("Aplikasi"), Anda menyetujui Syarat &amp; Ketentuan ini. Jika tidak setuju, silakan hentikan penggunaan Aplikasi.</p>
+
+        <h2>2. Penafian Kesehatan &amp; Keselamatan</h2>
+        <p><strong>Harap dibaca dengan saksama:</strong> Informasi mengenai frekuensi gelombang otak dan binaural beats disediakan hanya untuk tujuan edukasi dan kebugaran umum. Aplikasi ini <strong>bukan alat medis</strong> dan tidak dimaksudkan untuk mendiagnosis, mengobati, menyembuhkan, atau mencegah penyakit atau kondisi medis apa pun.</p>
+        <ul>
+          <li>Efek audio binaural dapat berbeda pada setiap individu; tidak ada hasil tertentu yang dijamin.</li>
+          <li>Konsultasikan dengan tenaga medis profesional sebelum menggunakan alat entrainment audio jika Anda memiliki epilepsi, gangguan kejang, kondisi neurologis, atau sedang hamil.</li>
+          <li><strong>Jangan gunakan Aplikasi ini saat mengemudi, mengoperasikan mesin berat, atau dalam situasi yang membutuhkan kewaspadaan penuh.</strong></li>
+          <li>Dengarkan pada volume yang nyaman dan aman saat menggunakan headphone.</li>
+        </ul>
+
+        <h2>3. Lisensi &amp; Penggunaan yang Diizinkan</h2>
+        <p>Kami memberikan lisensi terbatas, non-eksklusif, dan dapat dicabut untuk menggunakan Aplikasi bagi keperluan pribadi non-komersial pada perangkat Android yang Anda miliki atau kendalikan. Anda tidak diperbolehkan melakukan rekayasa balik, mendistribusikan ulang, atau mengakali kontrol akses premium.</p>
+
+        <h2>4. Peningkatan Premium &amp; Pembayaran</h2>
+        <p>Peningkatan Premium opsional (yang menghapus iklan dan membuka fitur tambahan) ditagih dan dikelola sepenuhnya melalui <strong>Google Play Billing</strong>. Permintaan pengembalian dana dan pengelolaan langganan mengikuti kebijakan resmi Google Play.</p>
+
+        <h2>5. Penafian Jaminan &amp; Batasan Tanggung Jawab</h2>
+        <p>Aplikasi disediakan "apa adanya" dan "sebagaimana tersedia" tanpa jaminan dalam bentuk apa pun. Sejauh diizinkan oleh hukum yang berlaku, Monliev Labs tidak bertanggung jawab atas kerugian tidak langsung, insidental, atau konsekuensial yang timbul akibat penggunaan Aplikasi.</p>
+
+        <h2>6. Hukum yang Berlaku</h2>
+        <p>Syarat &amp; Ketentuan ini diatur berdasarkan hukum Republik Indonesia.</p>
+
+        <h2>7. Privasi &amp; Kontak</h2>
+        <p>Praktik data dijelaskan dalam <a href="./privacy-policy.html">Kebijakan Privasi</a> kami. Untuk dukungan atau pertanyaan, hubungi <a href="mailto:support@monliev.my.id">support@monliev.my.id</a>.</p>
+      </article>
     </div>
   </main>
 
@@ -65,5 +103,6 @@
       <span><a href="../" style="color:var(--color-mist);text-decoration:none;">monliev.my.id</a></span>
     </div>
   </footer>
+  <script src="../lang-toggle.js"></script>
 </body>
 </html>
