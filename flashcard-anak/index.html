@@ -1,0 +1,214 @@
+---
+---
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard: Kartu Belajar Anak — Kartu Edukasi Anak Offline-First</title>
+  <meta name="description" content="Kartu menyimak, logika, nilai kehidupan, dan latihan komunikasi untuk mendampingi anak jenjang Playgroup, TK, dan SD secara offline.">
+  <meta property="og:title" content="Flashcard: Kartu Belajar Anak">
+  <meta property="og:description" content="Kartu edukasi pendamping orang tua, 100% offline-first dan tanpa login.">
+  <meta property="og:image" content="https://monliev.my.id/flashcard-anak/feature-graphic.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://monliev.my.id/flashcard-anak/feature-graphic.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="announcement">
+    Flashcard: Kartu Belajar Anak v1.0.0 · Aplikasi pendamping orang tua, 100% offline &amp; tanpa login.
+    <a href="../">Lihat semua aplikasi &rarr;</a>
+  </div>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev labs<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">Semua Aplikasi</a>
+        <a href="#tampilan">Tampilan</a>
+        <a href="./privacy-policy.html">Privasi</a>
+        <a href="./terms-of-service.html">Ketentuan</a>
+        <a href="./support.html">Bantuan</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:support@monliev.my.id">Bantuan</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Edukasi · v1.0.0</span>
+        <h1>Flashcard: Kartu Belajar Anak</h1>
+        <p class="hero-sub">Kartu menyimak, logika, nilai kehidupan, dan latihan komunikasi untuk mendampingi anak jenjang Playgroup, TK, dan SD secara hangat, terarah, dan offline.</p>
+        <div class="hero-cta">
+          <a class="btn-ember" href="#tampilan">Lihat Tampilan</a>
+          <a class="btn-outline" href="./privacy-policy.html">Kebijakan Privasi</a>
+          <a class="btn-ghost" href="./terms-of-service.html">Ketentuan <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+
+      <div class="spec-panel">
+        <div class="spec-header">
+          <span>Detail Aplikasi</span>
+          <span>Flashcard: Kartu Belajar Anak</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Package ID</span>
+          <span class="spec-value">id.my.monliev.flashcardanak</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Versi</span>
+          <span class="spec-value">1.0.0</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Model Data</span>
+          <span class="spec-value">100% Lokal / Offline</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Keamanan Anak</span>
+          <span class="spec-value">Parent-led &amp; Parental Gate</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="tampilan" class="section-fog">
+    <div class="container">
+      <div class="section-head">
+        <h2>Tampilan Aplikasi</h2>
+        <p>Klik gambar untuk melihat detail layar lebih besar.</p>
+      </div>
+
+      <figure style="margin:0 0 32px;text-align:center;">
+        <img
+          src="./feature-graphic.png"
+          alt="Flashcard: Kartu Belajar Anak — Feature Graphic"
+          style="width:100%;max-width:1024px;height:auto;border-radius:var(--radius-card);border:1px solid #e4e4e7;display:block;margin:0 auto;cursor:pointer;"
+          data-full="./feature-graphic.png"
+          data-caption="Flashcard: Kartu Belajar Anak"
+          class="feature-banner-img"
+        >
+      </figure>
+
+      {% assign shots = site.static_files | where_exp: "f", "f.path contains '/flashcard-anak/screenshots/'" | sort: "name" %}
+      {% assign has_shots = false %}
+      <div class="gallery-strip">
+        {% for f in shots %}
+          {% assign ext = f.extname | downcase %}
+          {% if ext == '.png' or ext == '.jpg' or ext == '.jpeg' or ext == '.webp' %}
+            {% assign has_shots = true %}
+            {% assign clean_label = f.basename | replace: '_', ' ' | replace: '-', ' ' %}
+            <div class="mockup-item" data-full="{{ f.path | relative_url }}" data-caption="{{ clean_label }}">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <img src="{{ f.path | relative_url }}" alt="{{ clean_label }}" loading="lazy">
+                </div>
+              </div>
+              <div class="mockup-caption">{{ clean_label }}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% unless has_shots %}
+        <div class="gallery-empty">
+          Upload file screenshot HP (`.png` / `.jpg` / `.webp`) ke folder <code>flashcard-anak/screenshots/</code> di repo GitHub Pages — gambar akan tampil otomatis di sini dalam bingkai mockup HP.
+        </div>
+      {% endunless %}
+    </div>
+  </section>
+
+  <section class="section-paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Fitur Utama</h2>
+        <p>Dirancang khusus untuk dipegang orang tua/wali sebagai pendamping belajar harian tanpa kewajiban akun.</p>
+      </div>
+      <div class="principles-grid">
+        <div class="card">
+          <h3>Parent-Led &amp; Offline-First</h3>
+          <p>Seluruh kartu, progres belajar, status kartu, dan streak harian tersimpan lokal di perangkat tanpa memerlukan login atau koneksi internet.</p>
+        </div>
+        <div class="card">
+          <h3>Jenjang Playgroup, TK &amp; SD</h3>
+          <p>Materi terstruktur untuk melatih menyimak, logika, nilai kehidupan, dan komunikasi anak lengkap dengan tips diskusi untuk orang tua.</p>
+        </div>
+        <div class="card">
+          <h3>Baca Suara (TTS) &amp; Parental Gate</h3>
+          <p>Dukungan pembacaan suara bawaan perangkat (Indonesia &amp; English), iklan non-personalized ramah keluarga di versi gratis, serta pembelian sekali bayar bebas iklan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="../" style="color:#ffffff;">monliev labs<span class="wordmark-dot"></span></a>
+          <p>Aplikasi pendamping belajar offline-first dan ramah privasi untuk keluarga Indonesia.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Dokumen</h4>
+          <ul>
+            <li><a href="./privacy-policy.html">Kebijakan Privasi</a></li>
+            <li><a href="./terms-of-service.html">Syarat &amp; Ketentuan</a></li>
+            <li><a href="./support.html">Bantuan &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Aplikasi Lain</h4>
+          <ul>
+            <li><a href="../puasaku/">PuasaKu</a></li>
+            <li><a href="../dompet-barcode-spbu/">Dompet Barcode SPBU</a></li>
+            <li><a href="../brainwave/">Brainwave — Sleep &amp; Focus</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="mailto:support@monliev.my.id">support@monliev.my.id</a></li>
+            <li><a href="../app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Flashcard: Kartu Belajar Anak · id.my.monliev.flashcardanak</span>
+        <span>monliev.my.id</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" type="button">Tutup &times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+      document.querySelectorAll('.mockup-item, .feature-banner-img').forEach((item) => {
+        item.addEventListener('click', () => {
+          img.src = item.dataset.full;
+          img.alt = item.dataset.caption;
+          cap.textContent = item.dataset.caption;
+          lb.classList.add('open');
+        });
+      });
+      const close = () => lb.classList.remove('open');
+      closeBtn.addEventListener('click', close);
+      lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>
