@@ -1,0 +1,197 @@
+---
+---
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TarifTol.id: Cek Tarif Tol — Kalkulator Tol Indonesia Offline</title>
+  <meta name="description" content="Cek tarif tol lintas ruas Gol I–V, 186 gerbang dan 70 ruas tol Indonesia, offline, cek saldo e-Toll, dan darurat tol 14080.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="announcement">
+    TarifTol.id v2.4.0 · 186 gerbang &amp; 70 ruas tol Indonesia, bisa dipakai offline.
+    <a href="../">Lihat semua aplikasi &rarr;</a>
+  </div>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev labs<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">Semua Aplikasi</a>
+        <a href="#tampilan">Tampilan</a>
+        <a href="./privacy-policy.html">Privasi</a>
+        <a href="./terms.html">Ketentuan</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:monliev@icloud.com">Bantuan</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Utilitas · v2.4.0</span>
+        <h1>TarifTol.id: Cek Tarif Tol</h1>
+        <p class="hero-sub">Hitung estimasi total tarif tol lintas ruas untuk Golongan I–V di seluruh Indonesia, lengkap dengan rincian per ruas, cek saldo e-Toll, estimasi BBM, dan nomor darurat tol 14080 — 100% bisa dipakai offline.</p>
+        <div class="hero-cta">
+          <a class="btn-ember" href="#tampilan">Lihat Tampilan</a>
+          <a class="btn-outline" href="./privacy-policy.html">Kebijakan Privasi</a>
+          <a class="btn-ghost" href="./terms.html">Ketentuan <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+
+      <div class="spec-panel">
+        <div class="spec-header">
+          <span>Detail Aplikasi</span>
+          <span>TarifTol.id</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Package ID</span>
+          <span class="spec-value">id.my.monliev.tariftol</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Versi</span>
+          <span class="spec-value">2.4.0</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Cakupan Data</span>
+          <span class="spec-value">186 Gerbang · 70 Ruas Tol</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Mode Data</span>
+          <span class="spec-value">Offline + Update OTA HTTPS</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="tampilan" class="section-fog">
+    <div class="container">
+      <div class="section-head">
+        <h2>Tampilan Aplikasi</h2>
+        <p>Klik gambar untuk melihat detail layar lebih besar.</p>
+      </div>
+
+      {% assign shots = site.static_files | where_exp: "f", "f.path contains '/tariftol/screenshots/'" | sort: "name" %}
+      {% assign has_shots = false %}
+      <div class="gallery-strip">
+        {% for f in shots %}
+          {% assign ext = f.extname | downcase %}
+          {% if ext == '.png' or ext == '.jpg' or ext == '.jpeg' or ext == '.webp' %}
+            {% assign has_shots = true %}
+            {% assign clean_label = f.basename | replace: '_', ' ' | replace: '-', ' ' %}
+            <div class="mockup-item" data-full="{{ f.path | relative_url }}" data-caption="{{ clean_label }}">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <img src="{{ f.path | relative_url }}" alt="{{ clean_label }}" loading="lazy">
+                </div>
+              </div>
+              <div class="mockup-caption">{{ clean_label }}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% unless has_shots %}
+        <div class="gallery-empty">
+          Upload file screenshot HP (`.png` / `.jpg` / `.webp`) ke folder <code>tariftol/screenshots/</code> di repo GitHub Pages — gambar akan tampil otomatis di sini dalam bingkai mockup HP.
+        </div>
+      {% endunless %}
+    </div>
+  </section>
+
+  <section class="section-paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Fitur Utama</h2>
+        <p>Dirancang agar perencanaan perjalanan tol lintas kota lebih cepat, hemat, dan aman.</p>
+      </div>
+      <div class="principles-grid">
+        <div class="card">
+          <h3>Kalkulator Lintas Ruas Gol I–V</h3>
+          <p>Pilih gerbang asal dan tujuan di Trans Jawa, Jabodetabek, Cipularang, Padaleunyi, Trans Sumatera, Bali Mandara, Balikpapan–Samarinda, Manado–Bitung, dan Makassar — lengkap dengan mode 1× &amp; PP (2×).</p>
+        </div>
+        <div class="card">
+          <h3>Cek Saldo e-Toll &amp; Estimasi BBM</h3>
+          <p>Lihat rincian tarif per operator, estimasi jarak tempuh &amp; durasi, cek kecukupan saldo e-Toll, perkiraan biaya BBM, serta bagikan kartu ringkasan tarif ke WhatsApp.</p>
+        </div>
+        <div class="card">
+          <h3>Darurat 14080 &amp; Offline-First</h3>
+          <p>Akses cepat nomor derek Jasa Marga 14080, Hutama Karya, Astra Tol Cipali, Polisi 110, dan Ambulans 119 bahkan tanpa sinyal. Data tersimpan lokal dengan pembaruan berkala saat online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="../" style="color:#ffffff;">monliev labs<span class="wordmark-dot"></span></a>
+          <p>TarifTol.id adalah aplikasi utilitas independen dan bukan layanan resmi dari BPJT, Kementerian Pekerjaan Umum, PT Jasa Marga, maupun operator jalan tol lainnya.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Dokumen</h4>
+          <ul>
+            <li><a href="./privacy-policy.html">Kebijakan Privasi</a></li>
+            <li><a href="./terms.html">Syarat &amp; Ketentuan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Aplikasi Lain</h4>
+          <ul>
+            <li><a href="../puasaku/">PuasaKu</a></li>
+            <li><a href="../dompet-barcode-spbu/">Dompet Barcode SPBU</a></li>
+            <li><a href="../brainwave/">Brainwave — Sleep &amp; Focus</a></li>
+            <li><a href="../flashcard-anak/">Flashcard: Kartu Belajar Anak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="mailto:monliev@icloud.com">monliev@icloud.com</a></li>
+            <li><a href="https://tariftol.monliev.my.id" target="_blank" rel="noopener noreferrer">tariftol.monliev.my.id</a></li>
+            <li><a href="../app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TarifTol.id · id.my.monliev.tariftol</span>
+        <span>monliev.my.id</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" type="button">Tutup &times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+      document.querySelectorAll('.mockup-item').forEach((item) => {
+        item.addEventListener('click', () => {
+          img.src = item.dataset.full;
+          img.alt = item.dataset.caption;
+          cap.textContent = item.dataset.caption;
+          lb.classList.add('open');
+        });
+      });
+      const close = () => lb.classList.remove('open');
+      closeBtn.addEventListener('click', close);
+      lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>
