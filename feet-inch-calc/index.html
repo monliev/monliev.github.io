@@ -1,0 +1,197 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feet Inch Calculator: Fraction — Offline Construction Calculator</title>
+  <meta name="description" content="Offline-first construction calculator and unit converter with fractional feet &amp; inches, stair layout, roof pitch, framing spacing, and 1D/2D cut lists.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="announcement">
+    Feet Inch Calculator: Fraction · Offline-first construction calculator &amp; unit converter.
+    <a href="../">All apps &rarr;</a>
+  </div>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev labs<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">All Apps</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms-of-service.html">Terms</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:support@monliev.my.id">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Utilities · Android App</span>
+        <h1>Feet Inch Calculator: Fraction</h1>
+        <p class="hero-sub">Offline-first construction calculator and unit converter built for tradespeople and DIYers — fractional feet &amp; inches, stair layouts, roof pitch, framing spacing, and 1D/2D cut lists with local history.</p>
+        <div class="hero-cta">
+          <a class="btn-ember" href="#screenshots">View Screenshots</a>
+          <a class="btn-outline" href="./privacy-policy.html">Privacy Policy</a>
+          <a class="btn-ghost" href="./terms-of-service.html">Terms <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+
+      <div class="spec-panel">
+        <div class="spec-header">
+          <span>App Specs</span>
+          <span>Construction</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Platform</span>
+          <span class="spec-value">Android</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Storage</span>
+          <span class="spec-value">100% Local (Room &amp; DataStore)</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Account Required</span>
+          <span class="spec-value">No login required</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Mode</span>
+          <span class="spec-value">Offline-First</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="screenshots" class="section-fog">
+    <div class="container">
+      <div class="section-head">
+        <h2>App Preview</h2>
+        <p>Tap any screen to inspect full-size preview.</p>
+      </div>
+
+      {% assign shots = site.static_files | where_exp: "f", "f.path contains '/feet-inch-calc/screenshots/'" | sort: "name" %}
+      {% assign has_shots = false %}
+      <div class="gallery-strip">
+        {% for f in shots %}
+          {% assign ext = f.extname | downcase %}
+          {% if ext == '.png' or ext == '.jpg' or ext == '.jpeg' or ext == '.webp' %}
+            {% assign has_shots = true %}
+            {% assign clean_label = f.basename | replace: '_', ' ' | replace: '-', ' ' %}
+            <div class="mockup-item" data-full="{{ f.path | relative_url }}" data-caption="{{ clean_label }}">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <img src="{{ f.path | relative_url }}" alt="{{ clean_label }}" loading="lazy">
+                </div>
+              </div>
+              <div class="mockup-caption">{{ clean_label }}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% unless has_shots %}
+        <div class="gallery-empty">
+          Upload phone screenshots (`.png` / `.jpg` / `.webp`) to <code>feet-inch-calc/screenshots/</code> in your GitHub Pages repo — they will render automatically here inside phone mockups.
+        </div>
+      {% endunless %}
+    </div>
+  </section>
+
+  <section class="section-paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Key Features</h2>
+        <p>Designed to work reliably on the jobsite without requiring an internet connection or account.</p>
+      </div>
+      <div class="principles-grid">
+        <div class="card">
+          <h3>Fractional Calculator &amp; Converter</h3>
+          <p>Compute feet, inches, and fractions with customizable precision, haptic feedback, copy formats, and instant unit conversion.</p>
+        </div>
+        <div class="card">
+          <h3>Jobsite Layout Tools</h3>
+          <p>Estimate stair layouts, roof pitch, framing spacing, and 1D/2D cut lists with CSV export support via optional rewarded pass.</p>
+        </div>
+        <div class="card">
+          <h3>Local History &amp; Privacy</h3>
+          <p>Save calculation history and custom labels locally on your device using Android Room (SQLite) and Jetpack DataStore — clear anytime with one tap.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="../" style="color:#ffffff;">monliev labs<span class="wordmark-dot"></span></a>
+          <p>All calculations and cut lists are for estimating purposes only. Always verify critical measurements before cutting materials.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="./terms-of-service.html">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Other Apps</h4>
+          <ul>
+            <li><a href="../puasaku/">PuasaKu</a></li>
+            <li><a href="../dompet-barcode-spbu/">Dompet Barcode SPBU</a></li>
+            <li><a href="../brainwave/">Brainwave — Sleep &amp; Focus</a></li>
+            <li><a href="../flashcard-anak/">Flashcard: Kartu Belajar Anak</a></li>
+            <li><a href="../tariftol/">TarifTol.id</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:support@monliev.my.id">support@monliev.my.id</a></li>
+            <li><a href="../app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Feet Inch Calculator: Fraction · Monliev Labs</span>
+        <span>monliev.my.id</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" type="button">Close &times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+      document.querySelectorAll('.mockup-item').forEach((item) => {
+        item.addEventListener('click', () => {
+          img.src = item.dataset.full;
+          img.alt = item.dataset.caption;
+          cap.textContent = item.dataset.caption;
+          lb.classList.add('open');
+        });
+      });
+      const close = () => lb.classList.remove('open');
+      closeBtn.addEventListener('click', close);
+      lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>
