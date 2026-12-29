@@ -5,14 +5,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none';">
   <title>Flashcard: Kartu Belajar Anak — Kartu Edukasi Anak Offline-First</title>
   <meta name="description" content="Kartu menyimak, logika, nilai kehidupan, dan latihan komunikasi untuk mendampingi anak jenjang Playgroup, TK, dan SD secara offline.">
   <meta property="og:title" content="Flashcard: Kartu Belajar Anak">
   <meta property="og:description" content="Kartu edukasi pendamping orang tua, 100% offline-first dan tanpa login.">
-  <meta property="og:image" content="https://monliev.my.id/flashcard-anak/feature-graphic.png">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://monliev.my.id/flashcard-anak/feature-graphic.png">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -81,17 +79,6 @@
         <h2>Tampilan Aplikasi</h2>
         <p>Klik gambar untuk melihat detail layar lebih besar.</p>
       </div>
-
-      <figure style="margin:0 0 32px;text-align:center;">
-        <img
-          src="./feature-graphic.png"
-          alt="Flashcard: Kartu Belajar Anak — Feature Graphic"
-          style="width:100%;max-width:1024px;height:auto;border-radius:var(--radius-card);border:1px solid #e4e4e7;display:block;margin:0 auto;cursor:pointer;"
-          data-full="./feature-graphic.png"
-          data-caption="Flashcard: Kartu Belajar Anak"
-          class="feature-banner-img"
-        >
-      </figure>
 
       {% assign shots = site.static_files | where_exp: "f", "f.path contains '/flashcard-anak/screenshots/'" | sort: "name" %}
       {% assign has_shots = false %}
@@ -165,6 +152,12 @@
             <li><a href="../puasaku/">PuasaKu</a></li>
             <li><a href="../dompet-barcode-spbu/">Dompet Barcode SPBU</a></li>
             <li><a href="../brainwave/">Brainwave — Sleep &amp; Focus</a></li>
+            <li><a href="../tariftol/">TarifTol.id</a></li>
+            <li><a href="../feet-inch-calc/">Feet Inch Calculator</a></li>
+            <li><a href="../electrical-calc/">Electrical Calc</a></li>
+            <li><a href="../voltguide/">VoltGuide</a></li>
+            <li><a href="../hvac-error-code/">AC &amp; Appliance Error Codes</a></li>
+            <li><a href="../actioncam-remote/">ActionCam Remote &amp; Guide</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -196,7 +189,7 @@
       const img = document.getElementById('lightbox-img');
       const cap = document.getElementById('lightbox-caption');
       const closeBtn = document.getElementById('lightbox-close');
-      document.querySelectorAll('.mockup-item, .feature-banner-img').forEach((item) => {
+      document.querySelectorAll('.mockup-item').forEach((item) => {
         item.addEventListener('click', () => {
           img.src = item.dataset.full;
           img.alt = item.dataset.caption;
