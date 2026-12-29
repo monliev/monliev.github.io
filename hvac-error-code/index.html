@@ -1,0 +1,204 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AC &amp; Appliance Error Codes — Offline HVAC &amp; Appliance Reference</title>
+  <meta name="description" content="204 offline AC, refrigerator, and washing machine error codes, LED blink patterns, no-code symptom diagnostics, P-T charts, and NTC thermistor tables.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="announcement">
+    AC &amp; Appliance Error Codes · 204 offline codes, P-T Chart &amp; NTC table in EN &amp; ID.
+    <a href="../">All apps &rarr;</a>
+  </div>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="wordmark" href="../">monliev labs<span class="wordmark-dot"></span></a>
+      <div class="nav-links">
+        <a href="../">All Apps</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms-of-service.html">Terms</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-ember" href="mailto:support@monliev.my.id">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Utilities · Android App · v1.0.0</span>
+        <h1>AC &amp; Appliance Error Codes</h1>
+        <p class="hero-sub">A 100% offline field reference built for HVAC and home appliance technicians (<em>Buku Saku Teknisi</em>). Look up 204 AC, refrigerator, and washing machine error codes, LED blink patterns, and symptom guides in seconds — with zero intrusive pop-up ads.</p>
+        <div class="hero-cta">
+          <a class="btn-ember" href="#screenshots">View Screenshots</a>
+          <a class="btn-outline" href="./privacy-policy.html">Privacy Policy</a>
+          <a class="btn-ghost" href="./terms-of-service.html">Terms <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+
+      <div class="spec-panel">
+        <div class="spec-header">
+          <span>App Specs</span>
+          <span>v1.0.0</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Package ID</span>
+          <span class="spec-value">id.my.monliev.hvacerrorcode</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Database</span>
+          <span class="spec-value">204 Codes &amp; Symptom Guides</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Brands Covered</span>
+          <span class="spec-value">10 AC · 9 Washer · 5 Fridge</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Languages</span>
+          <span class="spec-value">English &amp; Indonesia</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Storage</span>
+          <span class="spec-value">100% Offline (No Login)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="screenshots" class="section-fog">
+    <div class="container">
+      <div class="section-head">
+        <h2>App Preview</h2>
+        <p>Tap any screen to inspect full-size preview.</p>
+      </div>
+
+      {% assign shots = site.static_files | where_exp: "f", "f.path contains '/hvac-error-code/screenshots/'" | sort: "name" %}
+      {% assign has_shots = false %}
+      <div class="gallery-strip">
+        {% for f in shots %}
+          {% assign ext = f.extname | downcase %}
+          {% if ext == '.png' or ext == '.jpg' or ext == '.jpeg' or ext == '.webp' %}
+            {% assign has_shots = true %}
+            {% assign clean_label = f.basename | replace: '_', ' ' | replace: '-', ' ' %}
+            <div class="mockup-item" data-full="{{ f.path | relative_url }}" data-caption="{{ clean_label }}">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <img src="{{ f.path | relative_url }}" alt="{{ clean_label }}" loading="lazy">
+                </div>
+              </div>
+              <div class="mockup-caption">{{ clean_label }}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% unless has_shots %}
+        <div class="gallery-empty">
+          Upload phone screenshots (<code>.png</code> / <code>.jpg</code> / <code>.webp</code>) to <code>hvac-error-code/screenshots/</code> in your GitHub Pages repo — they will render automatically here inside phone mockups.
+        </div>
+      {% endunless %}
+    </div>
+  </section>
+
+  <section class="section-paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Key Features</h2>
+        <p>Built for basements, rooftops, and low-signal job sites — everything works completely offline.</p>
+      </div>
+      <div class="principles-grid">
+        <div class="card">
+          <h3>204 Bilingual Codes &amp; Brands</h3>
+          <p>Instant offline search by brand, error code, LED blink pattern, or symptom across 10 AC brands (Daikin, LG, Panasonic, Midea, Gree, Polytron, Aqua/Haier, Samsung, Sharp, Mitsubishi Electric), 9 washer brands, and 5 refrigerator brands.</p>
+        </div>
+        <div class="card">
+          <h3>Symptoms &amp; Blueprint Diagrams</h3>
+          <p>Diagnose no-code faults (buzzing PCB, hot spots, frosted pipes, clicking compressor, water leaks) with built-in vector diagrams and remote error lookup tips for Daikin, Panasonic, Mitsubishi Electric, and LG.</p>
+        </div>
+        <div class="card">
+          <h3>Offline Technician Toolkit</h3>
+          <p>Includes BTU/HP room calculator, refrigerant P-T chart (R22, R32, R410A, R134a, R600a), NTC thermistor table (5k/10k/15k/20k&Omega;), unit converter, bookmarks, local technician notes, and Dark Mode.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="../" style="color:#ffffff;">monliev labs<span class="wordmark-dot"></span></a>
+          <p>AC &amp; Appliance Error Codes is an independent reference tool not affiliated with or endorsed by any brand mentioned. Always disconnect power before servicing equipment.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="./terms-of-service.html">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Other Apps</h4>
+          <ul>
+            <li><a href="../puasaku/">PuasaKu</a></li>
+            <li><a href="../dompet-barcode-spbu/">Dompet Barcode SPBU</a></li>
+            <li><a href="../brainwave/">Brainwave — Sleep &amp; Focus</a></li>
+            <li><a href="../flashcard-anak/">Flashcard: Kartu Belajar Anak</a></li>
+            <li><a href="../tariftol/">TarifTol.id</a></li>
+            <li><a href="../feet-inch-calc/">Feet Inch Calculator</a></li>
+            <li><a href="../electrical-calc/">Electrical Calc</a></li>
+            <li><a href="../voltguide/">VoltGuide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:support@monliev.my.id">support@monliev.my.id</a></li>
+            <li><a href="../app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AC &amp; Appliance Error Codes · id.my.monliev.hvacerrorcode</span>
+        <span>monliev.my.id</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" type="button">Close &times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+      document.querySelectorAll('.mockup-item').forEach((item) => {
+        item.addEventListener('click', () => {
+          img.src = item.dataset.full;
+          img.alt = item.dataset.caption;
+          cap.textContent = item.dataset.caption;
+          lb.classList.add('open');
+        });
+      });
+      const close = () => lb.classList.remove('open');
+      closeBtn.addEventListener('click', close);
+      lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>

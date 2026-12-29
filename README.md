@@ -9,6 +9,7 @@ Standalone static site & legal hub for all **Monliev Labs** Android/Flutter appl
 - `feet-inch-calc/` — Feet Inch Calculator: Fraction (`id.my.monliev.feetinchcalc`)
 - `electrical-calc/` — Electrical Calc: Ohms & Wire (`id.my.monliev.electricalcalc`)
 - `voltguide/` — VoltGuide: Electrical & Tools (`id.my.monliev.voltguide`)
+- `hvac-error-code/` — AC & Appliance Error Codes (`id.my.monliev.hvacerrorcode`)
 - `lang-toggle.js` — Shared Indonesia / English switcher for legal & support pages
 - `app-ads.txt` — Google AdMob publisher verification (`pub-1247973710007961`)
 - `CNAME` — Custom domain (`monliev.my.id`)
